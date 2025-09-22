@@ -1,0 +1,4 @@
+The quick brown fox jumps over the lazy dog.
+Typing fast and accurately takes practice.
+Consistency is more important than speed at first.
+Robotics and programming need patience and precision.
